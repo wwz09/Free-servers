@@ -59,18 +59,17 @@ Android 项目与版本：[GitHub](https://github.com/Pawdroid/shadowrocket_for_
 
 
 ```
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?encryption=none&fp=chrome&headerType=none&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&security=reality&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu&type=tcp#%E6%AC%A7%E7%9B%9F+V2CROSS.COM
+vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&headerType=none&host=da1c91t.es2.hopnode.icu&path=%2F#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@194.147.173.117:443?encryption=none&security=tls&sni=uk1.connectsuite.org&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws#%E7%91%9E%E5%A3%AB+V2CROSS.COM
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=chrome&headerType=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu#%E8%8A%AC%E5%85%B0+V2CROSS.COM
+vless://45e66283-51ea-4184-8104-bef27b73b989@196.196.148.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=8cc3e3t.us12.safetunn.shop&fp=firefox&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&sid=0fce982486ad9e62&type=tcp&headerType=none#%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none#%E7%BE%8E%E5%9B%BD+Xerox
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?&security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&sni=bdc5a0t.lt4.h1clayd.click&type=tcp&headerType=none&host=bdc5a0t.lt4.h1clayd.click&path=%2F#%E6%AC%A7%E7%9B%9F+V2CROSS.COM
-vless://eba1353a-e926-476d-b92b-5370f85467be@179.253.160.59:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl12.zelviroi.org&fp=edge&pbk=awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI&sid=bcc28fb511500088&type=tcp&headerType=none#%E5%B7%B4%E8%A5%BF+V2CROSS.COM
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&security=tls&sni=dc1.evilnet.lat#%E4%BC%8A%E6%9C%97+V2CROSS.COM
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?encryption=none&security=reality&sni=95e489t.pl17.hopnode.icu&fp=firefox&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8&type=tcp&headerType=none#%E6%AC%A7%E7%9B%9F+V2CROSS.COM
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.148.187:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=33999at.de22.hopnode.icu&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&type=tcp&headerType=none#%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM
 vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?encryption=none&security=tls&type=tcp&sni=api-v2.adhara.gripe&flow=xtls-rprx-vision#%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none#%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=chrome&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?insecure=1&security=tls&sni=mother-earth.fyi#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
-vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?security=reality&type=tcp&headerType=http&path=%2F&host=technolife.com&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&sid=896ca4&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY&encryption=none#%E5%8A%A0%E6%8B%BF%E5%A4%A7+V2CROSS.COM
 ```
 
 
