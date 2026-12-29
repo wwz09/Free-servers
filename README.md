@@ -59,19 +59,9 @@ Android 项目与版本：[GitHub](https://github.com/Pawdroid/shadowrocket_for_
 
 
 ```
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.43:52014?security=reality&type=raw&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@guessable-turnpikes.cdn-content.com:443?encryption=none&security=tls&sni=guessable-turnpikes.cdn-content.com&fp=chrome&type=ws&host=guessable-turnpikes.cdn-content.com&path=%2Fws#%E7%91%9E%E5%85%B8+V2CROSS.COM
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.43:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?security=tls&type=ws&path=%2Fws&host=joyfuller-altruists.quick-cdn.net&packetEncoding=xudp&sni=joyfuller-altruists.quick-cdn.net&fp=chrome#%E7%91%9E%E5%85%B8+V2CROSS.COM
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@sparkling-gadabout.quick-cdn.net:443?encryption=none&security=tls&sni=sparkling-gadabout.quick-cdn.net&fp=chrome&type=ws&host=sparkling-gadabout.quick-cdn.net&path=%2Fws#%E7%91%9E%E5%85%B8+V2CROSS.COM
-hysteria2://capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8444?insecure=1&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM&security=tls&sni=vpn.local#%E5%8A%A0%E6%8B%BF%E5%A4%A7+%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81%E5%8D%9A%E9%98%BF%E5%8A%AA%E7%93%A6OVH
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@adheres-scruple.quick-cdn.net:443?security=tls&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net&packetEncoding=xudp&alpn=http%2F1.1&sni=adheres-scruple.quick-cdn.net&fp=chrome&encryption=none#%E7%91%9E%E5%85%B8+V2CROSS.COM
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.141.39:443#%E5%BE%B7%E5%9B%BD+%E9%98%BF%E9%87%8C%E4%BA%91
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?security=tls&type=ws&path=%2Fws&host=piracy-android.video-streams.org&packetEncoding=xudp&alpn=http%2F1.1&sni=piracy-android.video-streams.org&fp=chrome#%E7%91%9E%E5%85%B8+V2CROSS.COM
+vless://16390237-db45-4698-989e-51c12d9327ad@45.194.66.117:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=sirnichki.online&fp=firefox&pbk=t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo&sid=4de271fe8843f745&spx=%2F&type=tcp&headerType=none#%E5%8D%97%E9%9D%9E+V2CROSS.COM
 vless://9015df98-bede-40a9-a3ea-bd7b9973b48d@tool.toolfable.com:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=tool.toolfable.com&type=ws&headerType=none&host=tool.toolfable.com&path=%2F70079ed6b1a3#%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.109.228.149:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.7.16.241:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@guessable-turnpikes.cdn-content.com:443?security=tls&type=ws&path=%2Fws&host=guessable-turnpikes.cdn-content.com&packetEncoding=xudp&sni=guessable-turnpikes.cdn-content.com&fp=chrome&encryption=none#%E7%91%9E%E5%85%B8+V2CROSS.COM
+vless://a1e766a0-bc27-4d08-a462-98ac9e26db31@78.40.209.238:443?encryption=none&security=reality&sni=sempre.moscow&fp=firefox&pbk=pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0&sid=6789f9d3&type=xhttp&host=sempre.moscow&path=%2F&mode=auto#%E5%A5%A5%E5%9C%B0%E5%88%A9+V2CROSS.COM
 ```
 
 
