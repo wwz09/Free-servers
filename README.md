@@ -59,12 +59,12 @@ Android 项目与版本：[GitHub](https://github.com/Pawdroid/shadowrocket_for_
 
 
 ```
-vless://6cc640c4-6c30-47a0-92bb-e9b8251d188e@177.202.71.199:2053?encryption=none&security=reality&sni=www.asus.com&fp=chrome&pbk=tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI&sid=a1b2c3d4e5f6a7b8&type=grpc&authority=&serviceName=grpc&mode=gun#%E5%B7%B4%E8%A5%BF+V2CROSS.COM
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:13496?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=x1HbToy2KZgDNNJVgQZcPue_pOMYbDAwsbzzugHisyU&sid=6649ac88&spx=%2Fe563913b952292d&type=tcp&headerType=none#%E7%BE%8E%E5%9B%BD+%E7%BA%BD%E7%BA%A6%28Prudential%29
-vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.198.0.90:10443?encryption=none&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=xhttp&path=%2F5c38d3715a329fcb&mode=auto#%E5%8D%97%E9%9D%9E+V2CROSS.COM
-vmess://eyJhZGQiOiAiMjAyLjUwLjI1My44NyIsICJhaWQiOiAwLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxMTM3MSwgInBzIjogIlx1NjViMFx1ODk3Zlx1NTE3MCBWMkNST1NTLkNPTSIsICJzY3kiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.184.48:443#%E9%A6%99%E6%B8%AF+%E9%98%BF%E9%87%8C%E4%BA%91
 vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?&security=tls&fp=chrome&packet-encoding=xudp&alpn=http%2F1.1&sni=cdn.playremote.stream&type=ws&headerType=none&host=cdn.playremote.stream&path=%2Fsession-ws#%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.111:19999#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?sni=aisplay.ais.co.th&type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.220:8443?encryption=none&security=tls&sni=ee3.relayhub.icu&fp=chrome&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fconnect&mode=packet-up#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=ios&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto#%E7%BE%8E%E5%9B%BD+Xerox
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&host=es1.efv.me&packetEncoding=none&sni=es1.efv.me&fp=chrome&mode=stream-one#%E8%8B%B1%E5%9B%BD+%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A4%A7%E5%AD%A6
 ```
 
 
