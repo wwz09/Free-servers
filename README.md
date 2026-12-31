@@ -59,12 +59,15 @@ Android 项目与版本：[GitHub](https://github.com/Pawdroid/shadowrocket_for_
 
 
 ```
-vless://8add9237-2e97-4c64-9939-7603350940e5@62.83.199.138:443?encryption=none&security=reality&sni=www.microsoft.com&fp=chrome&pbk=R1_k4uaoCT0auR2YIB5doxRb0-BUfjECns4rRkL4qhE&sid=e71194d1&type=xhttp&path=%2F5df1dc0183c213a1&mode=auto#%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM
-vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@48.102.35.157:8443?security=reality&type=tcp&packetEncoding=xudp&sni=tradingview.com&fp=chrome&flow=xtls-rprx-vision&sid=8f3c6e2a1b5d4f09&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&encryption=none#%E7%BE%8E%E5%9B%BD+%E7%BA%BD%E7%BA%A6%28Prudential%29
-vless://159f66ab-622a-4760-9b41-3e4b6be8736f@85.10.147.85:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=vk.ru&fp=chrome&pbk=0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA&sid=7c41e6ab7c162a95&type=tcp&headerType=none#%E6%B3%95%E5%9B%BD+AMEN%E7%BD%91%E7%BB%9C
+vless://640943ce-18c9-4136-bc26-edd525292e1a@relieved-alexia-voice-google-7eb68f94.koyeb.app:443?encryption=none&security=tls&sni=relieved-alexia-voice-google-7eb68f94.koyeb.app&type=ws&path=%2Fvless#%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=ios&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto#%E7%BE%8E%E5%9B%BD+Xerox
+vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.198.0.90:10443?encryption=none&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=xhttp&path=%2F5c38d3715a329fcb&mode=auto#%E5%8D%97%E9%9D%9E+V2CROSS.COM
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=chrome&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&sid=ddb96e4b4dc953d5&type=tcp&headerType=none#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
+vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&type=tcp&headerType=none#%E4%BC%8A%E6%9C%97+V2CROSS.COM
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.195.157:8448?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI&security=reality&sid=497b9fa9b6050f45&sni=www.loopia.se&type=tcp#%E7%BE%8E%E5%9B%BD+Muskingum+College
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.189:19999?udp=1#%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E
+vless://a5073f2f-980e-4692-9228-2a9b9612641a@135.126.114.57:10443?encryption=none&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=xhttp&path=%2F5c38d3715a329fcb&mode=auto#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.16:443?encryption=none&security=reality&sni=15b171g.nl7.h1clayd.click&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&type=grpc&authority=&serviceName=5b79e8a94241&mode=gun#%E4%BB%A5%E8%89%B2%E5%88%97+V2CROSS.COM
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.16:443?security=reality&type=grpc&mode=gun&serviceName=5b79e8a94241&packetEncoding=xudp&sni=15b171g.nl7.h1clayd.click&fp=firefox&sid=50a749f0eccb628c&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE#%E4%BB%A5%E8%89%B2%E5%88%97+V2CROSS.COM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.101.118:19999#%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8
 ```
 
 
